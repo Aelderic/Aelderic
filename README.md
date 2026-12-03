@@ -11,28 +11,43 @@ I build **backend systems, data pipelines, and applied AI tools**. I’m a penul
 ## Featured projects
 
 - [**Builder Starter Kit**](https://github.com/Aelderic/builder-starter-kit) — A hands-on kit from my *From Users to Builders* talk. It takes you from idea to spec, code, and reusable prompts with an AI coding agent.
-- [**ClearAir**](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit) — I co-built a prototype that helps young people trying to quit vaping track progress and get support between counselling sessions. It was one of five winners at the 2026 Access to Justice Community Co-Lab.
+- **ClearAir** — I co-built a prototype that helps young people trying to quit vaping track progress and get support between counselling sessions. It was one of five winners at the 2026 Access to Justice Community Co-Lab and was showcased at LAW@CDC. [The Straits Times feature](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit)
 - [**Wise Card Case Study**](https://github.com/Aelderic/wise-card-case-study) — Python notebooks and SQL for analysing card transaction profitability, projecting 12-month customer value, and comparing growth opportunities across markets.
 
 ## Engineering highlights
 
-- **Coda Payments** — Built payment analytics pipelines and AI-assisted billing audits, including an extraction workflow that processed **1,000+ contract files**.
-- **Shopee** — Shipped backend features for an AI analytics platform serving **8K+ daily active users** and tripled multi-agent workflow throughput.
-- **GovTech Singapore** — Built Airflow pipelines for **100+ governance controls** and a retrieval-augmented chatbot for cybersecurity policy queries.
+- **Coda Payments** — Built Python and SQL analytics pipelines covering **about 130 card channels** and an AI-assisted billing audit workflow that processed **1,000+ contract files**.
+- **Shopee** — Led backend development for a production AI analytics platform serving **8K+ daily active users**. Redesigned multi-agent orchestration to **triple workflow throughput**.
+- **GovTech Singapore** — Built a cybersecurity policy chatbot and Airflow pipelines for **100+ governance controls**. Led development of an AI policy simulation prototype selected for **GovTech LAUNCH!**
+- **SkillsFuture Singapore** — Built jobs and skills APIs serving **10K+ requests per day** at **under 200 ms** and orchestrated pipelines processing **5+ TB per month**.
 - **Razer** — Built distributed ETL pipelines that ingested and backfilled **70B+ events** for commerce analytics.
 
 ## Toolkit
 
 ![Python, SQL, Airflow, and AWS](assets/toolkit.svg)
 
-## Community
+## Community & leadership
 
-I lead research at **SMU Artificial Intelligence Club** and help students get hands-on with AI through workshops and community events. I co-founded **Savvy Savers** to help young people practise everyday financial decisions through simulations. [Read my SMU profile](https://blog.smu.edu.sg/story/journey-leadership-social-impact-anson-koh)
+- **SMU Artificial Intelligence Club** — I lead research and previously led partnerships. I helped organise the GMI × Z.ai Agent Forge Hackathon, where **100+ builders shipped 16 projects**. [Event recap](https://www.linkedin.com/posts/waveai-global_ai-hackathon-singapore-activity-7449781807593570304-0LLq)
+- **Savvy Savers** — I co-founded and lead a youth financial literacy initiative that teaches budgeting through simulation camps. We received funding in Season 5 of the Youth Action Challenge. [TheSmartLocal feature](https://thesmartlocal.com/read/youth-action-challenge-2024/) · [National Youth Council project profile](https://isomer-user-content.by.gov.sg/139/25ad93c1-9d02-4d66-8bcb-4100a310aced/YAC%20S5%20Project%20Summary%20for%20Website.pdf#page=11)
+- **Interact Club of Sembawang** — As charter president, I helped start Singapore’s first public health-focused Interact Club and led youth outreach projects with Yishun Health and HealthServe. [The Straits Times](https://www.straitstimes.com/singapore/new-interact-club-in-sembawang-has-community-health-as-its-youth-members-main-objective) · [CNA](https://www.youtube.com/watch?v=XWEcvVXSJI8) · [联合早报](https://www.zaobao.com.sg/news/singapore/story20220616-1283388)
+
+<details>
+<summary>More community work and coverage</summary>
+
+- **SMU Whitehat Society** — Led partnerships and raised over **$43,000 in sponsorships** for [WhiteHacks 2025](https://www.linkedin.com/posts/smuwhitehats_limitless-techisthefuture-explorethepossibilities-activity-7309164786628337666-MMSa), a cybersecurity outreach programme for junior college and polytechnic students.
+- **Talent Exchange** — Represented SMU at the 12th Lee Kuan Yew Global Business Plan Competition and pitched to deep-tech founders. [Watch my segment](https://www.youtube.com/watch?v=86mYv3IuuNY&t=131s)
+- **Merlion Exchange Programme** — Represented SMU in an ASEAN sustainability exchange and was featured in the inaugural programme newsletter.
+
+[Read my SMU profile on leadership and social impact](https://blog.smu.edu.sg/story/journey-leadership-social-impact-anson-koh)
+
+</details>
 
 ## Recognition
 
-- 🥇 **Bending Spoons First Commit 2026** — 1st place
+- 🥇 **Bending Spoons First Commit 2026** — 1st place with a three-person team that built a product in three days
 - 🥇 **UBS SMU-X IT Solution Architecture Award 2026** — 1st place for a team-built multi-agent client onboarding prototype
+- [**Ryde Education Merit Awards 2024**](https://rydesharing.com/congratulations-to-the-award-recipients-of-rema-2024/) — Appreciation Award for work in AI, cybersecurity, and financial literacy outreach
 
 ## GitHub activity
 
