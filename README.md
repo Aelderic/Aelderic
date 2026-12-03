@@ -58,12 +58,36 @@ Dean’s List (AY 2024/25 and 2025/26) · SMUSA Student Life Award (AY 2024/25) 
 
 </details>
 
+### Volunteering
+
+At **SHINE Children and Youth Services**, I provide one-to-one peer support through [Walk With Me](https://www.shine.org.sg/mental-health-services) and help facilitate emotional resilience workshops in schools. At **Youth Corps Singapore**, I’ve coordinated volunteer befrienders and led early literacy activities for preschoolers through [KidsLearn](https://discover.nyc.gov.sg/civicaction/Join-Opportunities/Landing/KidsLearn---Term-1-2026).
+
+<details>
+<summary>More volunteering and outreach</summary>
+
+- **SGExams** — Tutored students, helped create free study resources, and co-organised academic consultations and study skills workshops.
+- **KidSTART Singapore** — Supported family outreach, delivered learning materials and care packages, and helped run parent–child activities. [KidSTART volunteering](https://kidstart.sg/be-a-volunteer/)
+- **Lighthouse and Limitless** — Provided one-to-one youth befriending with Lighthouse and supported fundraising and community events with Limitless.
+- **LOVE, NILS** — Prepared care items and supported events for children with cancer and their families.
+- **Ministry of Social and Family Development** — Helped collect data and shared information about support services during the [2022 Street Count of Rough Sleepers](https://www.msf.gov.sg/media-room/article/sharp-drop-in-rough-sleepers-as-community-support-expands-street-count-2022).
+
+</details>
+
 ## Recognition
 
 - 🥇 **Bending Spoons First Commit 2026** — 1st place with a three-person team that built a product in three days
 - 🥇 **UBS SMU-X IT Solution Architecture Award 2026** — 1st place for a team-built multi-agent client onboarding prototype
 - **2025 competitions** — 3rd place with my team at the SCS × AWS Jam Hackathon and 17th globally in the Indonesia Young Coders League. [SMU IIE Year in Review](https://iie.smu.edu.sg/sites/iie.smu.edu.sg/files/2025_Year%20in%20Review/2025%20Year%20in%20Review_compressed.pdf#page=11)
 - [**Ryde Education Merit Awards 2024**](https://rydesharing.com/congratulations-to-the-award-recipients-of-rema-2024/) — Appreciation Award for work in AI, cybersecurity, and financial literacy outreach
+
+<details>
+<summary>More 2026 hackathon results</summary>
+
+- **Shopee SMART Hackathon** — 3rd place for an AI tool that tracked sentiment and recurring themes in Glassdoor reviews and turned them into dashboards.
+- **GovTech DG Sprints Vibe Coding Challenge** — Top 3 in the individual category for an AI-assisted compliance prototype that modelled risk and supported policy analysis.
+- **Manus AI for All Create-a-thon (Singapore)** — Finalist (top 9).
+
+</details>
 
 ## GitHub activity
 
