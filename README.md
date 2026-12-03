@@ -47,21 +47,50 @@ I build **backend systems, data infrastructure, and AI tools**.
 
 ## Toolkit
 
-![Python, SQL, Airflow, and AWS](assets/toolkit.svg)
+![Core stack: Python, SQL, Apache Airflow, dbt, and AWS](assets/toolkit.svg)
 
-AWS Certified AI Practitioner · AWS Certified Cloud Practitioner
+- **More languages** — Java, C, C++, JavaScript, and Swift
+- **Data engineering** — AWS Glue, Amazon Redshift, PostgreSQL, MySQL, MongoDB, and Apache Superset
+- **Cloud & DevOps** — Amazon S3, IAM, Docker, Git, GitHub Actions, and Jenkins
+- **Applied AI** — Retrieval-augmented generation (RAG), multi-agent orchestration, and LLM evaluation
+- **Web** — React, Vue, HTML, and CSS
+
+## Certifications & training
+
+- [**AWS Certified AI Practitioner**](https://aws.amazon.com/certification/certified-ai-practitioner/) · Aug 2026 to Aug 2029
+- [**AWS Certified Cloud Practitioner**](https://aws.amazon.com/certification/certified-cloud-practitioner/) · Jul 2026 to Jul 2029
 
 <details>
-<summary>Google and Heicoders Academy credentials</summary>
+<summary>Google certificates</summary>
 
-**Google**
+**Jan 2025**
 
-- **Jan 2025** — Advanced Data Analytics, Data Analytics, Cybersecurity, Project Management, UX Design, and Digital Marketing & E-commerce
-- **Dec 2024** — AI Essentials and Prompting Essentials
+- Advanced Data Analytics
+- Data Analytics
+- Cybersecurity
+- Project Management
+- UX Design
+- Digital Marketing & E-commerce
 
-**Heicoders Academy**
+**Dec 2024**
 
-- **Dec 2024** — Data Analytics Nanodegree, AI200 Applied Machine Learning, and DM100 Performance-Driven Digital Marketing with AI
-- **May 2024** — AI100 Python Programming & Data Visualisation and DA100 Data Analytics with SQL and Tableau
+- AI Essentials
+- Prompting Essentials
+
+</details>
+
+<details>
+<summary>Heicoders Academy training</summary>
+
+**Dec 2024**
+
+- Data Analytics Nanodegree
+- AI200 Applied Machine Learning
+- DM100 Performance-Driven Digital Marketing with AI
+
+**May 2024**
+
+- AI100 Python Programming & Data Visualisation
+- DA100 Data Analytics with SQL and Tableau
 
 </details>
