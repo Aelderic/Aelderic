@@ -19,9 +19,9 @@ I build **backend systems, data infrastructure, and AI tools**.
 
 ## Engineering impact
 
-- **Shopee** — Led backend development for an AI analytics platform serving **8K+ daily active users** and tripled multi-agent workflow throughput.
+- **Shopee** — Led backend development for an AI analytics platform serving **8K+ daily active users** and tripled multi-agent workflow throughput. I was the **only intern on the team’s Developer on Duty rotation**, resolving bug tickets and **20+ production incidents**.
 - **Coda Payments** — Built payments analytics for **about 130 card channels** and an AI-assisted extraction workflow that processed **1,000+ contract files**.
-- **GovTech Singapore** — Built Airflow pipelines for **100+ governance controls** and led an AI policy simulation prototype selected for **GovTech LAUNCH!**
+- **GovTech Singapore** — Built Airflow pipelines for **100+ governance controls**. Led an AI policy simulation prototype that was one of six projects selected for **GovTech LAUNCH!** The team is developing it further through **GovTech’s AI Incubator with Google**.
 - **SkillsFuture Singapore** — Built APIs handling **10K+ requests per day** at under 200 ms and orchestrated pipelines processing **5+ TB per month**.
 - **Razer** — Built ETL pipelines that ingested and backfilled **70B+ events** for commerce analytics.
 
