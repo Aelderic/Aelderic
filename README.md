@@ -1,5 +1,7 @@
 # Hi, I’m Anson Koh 👋
 
+![A terminal, database, and AI network connected by a data pipeline](assets/profile-banner.svg)
+
 I build **backend systems, data pipelines, and applied AI tools**. I’m a penultimate-year Computer Science student and Global Impact Scholar at Singapore Management University.
 
 **Incoming Backend Engineer Intern at TikTok Shop (Europe)** · **QwenWork Global Ambassador**
@@ -19,6 +21,10 @@ I build **backend systems, data pipelines, and applied AI tools**. I’m a penul
 - **GovTech Singapore** — Built Airflow pipelines for **100+ governance controls** and a retrieval-augmented chatbot for cybersecurity policy queries.
 - **Razer** — Built distributed ETL pipelines that ingested and backfilled **70B+ events** for commerce analytics.
 
+## Toolkit
+
+![Python, SQL, Airflow, and AWS](assets/toolkit.svg)
+
 ## Community
 
 I lead research at **SMU Artificial Intelligence Club** and help students get hands-on with AI through workshops and community events. I co-founded **Savvy Savers** to help young people practise everyday financial decisions through simulations. [Read my SMU profile](https://blog.smu.edu.sg/story/journey-leadership-social-impact-anson-koh)
@@ -27,3 +33,7 @@ I lead research at **SMU Artificial Intelligence Club** and help students get ha
 
 - 🥇 **Bending Spoons First Commit 2026** — 1st place
 - 🥇 **UBS SMU-X IT Solution Architecture Award 2026** — 1st place for a team-built multi-agent client onboarding prototype
+
+## GitHub activity
+
+[![Public GitHub contributions over the past year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aelderic&theme=tokyonight)](https://github.com/Aelderic?tab=overview)
