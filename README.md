@@ -28,12 +28,12 @@ I build **backend systems, data infrastructure, and AI tools**.
 
 - 🥇 **1st place** · Bending Spoons First Commit 2026. Built a product from scratch in three days with my team.
 - 🥇 **1st place** · UBS SMU-X IT Solution Architecture Award 2026 for our multi-agent client onboarding prototype.
-- 🏆 **One of five winning teams** · Access to Justice Community Co-Lab 2026. ClearAir was showcased at LAW@CDC.
+- 🥇 **Winner** · Access to Justice Community Co-Lab 2026 (one of five winning teams). ClearAir was showcased at LAW@CDC and featured in [The Straits Times](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit).
 - 🥉 **3rd place** · Shopee SMART Hackathon 2026. Built an AI tool that tracked sentiment and trends in Glassdoor reviews.
 - 🏆 **Top 3, individual category** · GovTech DG Sprints Vibe Coding Challenge 2026
 - 🏆 **Track Winner and Overall Top 9** · Manus AI for All Create-a-thon 2026, Singapore
 - 🏆 **5th place** · AI+X Soul Mate Pioneers, representing SMU and Singapore in Seoul. [Event coverage](https://www.etnews.com/20260131000010)
-- 🏆 **3rd place** · SCS × AWS Jam Hackathon 2025
+- 🥉 **3rd place** · SCS × AWS Jam Hackathon 2025
 - 🏆 **17th worldwide** · Indonesia Young Coders League 2025
 - **Top 30** · Ellipsis Tech Series Hackathon 2024 (HTX)
 - **Top 20%, open category** · GovTech AI Capture-the-Flag 2024
