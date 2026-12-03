@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="32" viewBox="0 0 142 32">
+  <rect x=".5" y=".5" width="141" height="31" rx="8" fill="#19283f" stroke="#4d678f"/>
+  <path d="m17 12-4 4 4 4m6-8 4 4-4 4" fill="none" stroke="#b8ceff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="36" y="21" fill="#edf4ff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="650">Repositories</text>
+</svg>

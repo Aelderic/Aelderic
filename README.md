@@ -1,37 +1,53 @@
 # Hi, I’m Anson Koh 👋
 
-![A terminal, database, and AI network connected by a data pipeline](assets/profile-banner.svg)
-
-I build **backend systems, data infrastructure, and AI tools**.
+![Backend systems, data infrastructure, and applied AI](assets/profile-banner.svg)
 
 **Incoming Backend Engineer Intern at TikTok Shop (Europe)** · **QwenWork Global Ambassador**
 
 **Global Impact Scholar at Singapore Management University** pursuing a double degree in Computer Science and Business Management (expected Aug 2028). Dean’s List in 2024/25 and 2025/26.
 
-[LinkedIn](https://www.linkedin.com/in/ansonkohh/) · [GitHub repositories](https://github.com/Aelderic?tab=repositories)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/ansonkohh/) [![GitHub repositories](assets/repositories.svg)](https://github.com/Aelderic?tab=repositories)
+
+[Featured projects](#featured-projects) · [Engineering impact](#engineering-impact) · [Awards](#awards--competitions)
 
 ## Featured projects
 
-- [**Neighbourly**](https://github.com/sofiabesenski4/neighbourly) — I chose the University of Victoria for my exchange to work on AI for social good. Through **INSPIRE’s STEM for Social Impact programme**, my team partnered with **The Existence Project** to build a RAG chatbot and printable resource guides that help people experiencing homelessness in Victoria find food, shelter, and other local services. [INSPIRE project profile](https://inspireuvic.org/project/neighbourly/)
-- [**Builder Starter Kit**](https://github.com/Aelderic/builder-starter-kit) — I created this hands-on kit for *From Users to Builders*, a talk I gave as an invited panellist at the [Pan-Canadian AI Webinar](https://mcmaster.wat2do.io/events/58782) hosted by the Young Generation chapters of the Association of Korean-Canadian Scientists and Engineers (AKCSE). The kit guides you from an idea to a working prototype with an AI coding agent.
-- [**Wise Card Case Study**](https://github.com/Aelderic/wise-card-case-study) — Python notebooks and SQL for analysing card profitability, forecasting customer value, and comparing growth opportunities across markets.
-- [**ClearAir**](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit) — I led end-to-end development of this app for young people trying to quit vaping, with progress tracking and support between counselling sessions. We rolled it out for testing and are discussing wider pilots with Singapore’s Ministry of Law, the People’s Association, and other partners while pursuing additional funding.
+### 🏘️ [Neighbourly](https://github.com/sofiabesenski4/neighbourly)
+
+I chose the University of Victoria for my exchange to work on AI for social good. Through **INSPIRE’s STEM for Social Impact programme**, my team partnered with **The Existence Project** to build a RAG chatbot and printable resource guides that help people experiencing homelessness in Victoria find food, shelter, and other local services. [INSPIRE project profile](https://inspireuvic.org/project/neighbourly/)
+
+### 🧰 [Builder Starter Kit](https://github.com/Aelderic/builder-starter-kit)
+
+I created this hands-on kit for *From Users to Builders*, a talk I gave as an invited panellist at the [Pan-Canadian AI Webinar](https://mcmaster.wat2do.io/events/58782) hosted by the Young Generation chapters of the Association of Korean-Canadian Scientists and Engineers (AKCSE). The kit guides you from an idea to a working prototype with an AI coding agent.
+
+### 🌱 [ClearAir](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit)
+
+I led end-to-end development of this app for young people trying to quit vaping, with progress tracking and support between counselling sessions. We rolled it out for testing and are discussing wider pilots with Singapore’s Ministry of Law, the People’s Association, and other partners while pursuing additional funding.
+
+### 📊 [Wise Card Case Study](https://github.com/Aelderic/wise-card-case-study)
+
+Python notebooks and SQL for analysing card profitability, forecasting customer value, and comparing growth opportunities across markets.
 
 ## Engineering impact
 
-- **Shopee** — Led backend development for an AI analytics platform serving **8K+ daily active users** and tripled multi-agent workflow throughput. I was the **only intern on the team’s Developer on Duty rotation**, resolving bug tickets and **20+ production incidents**.
-- **Coda Payments** — Built payments analytics for **about 130 card channels** and an AI-assisted extraction workflow that processed **1,000+ contract files**.
-- **GovTech Singapore** — Built Airflow pipelines for **100+ governance controls**. Led an AI policy simulation prototype that was one of six projects selected for **GovTech LAUNCH!** The team is developing it further through **GovTech’s AI Incubator with Google**.
-- **SkillsFuture Singapore** — Built APIs handling **10K+ requests per day** at under 200 ms and orchestrated pipelines processing **5+ TB per month**.
-- **Razer** — Built ETL pipelines that ingested and backfilled **70B+ events** for commerce analytics.
+- **Shopee** · **8K+ daily active users** · **3× multi-agent workflow throughput**<br>Led backend development for the AI analytics platform. As the **only intern on the team’s Developer on Duty rotation**, I resolved bug tickets and **20+ production incidents**.
+- **Coda Payments** · **About 130 card channels** · **1,000+ contract files processed**<br>Built payments analytics and an AI-assisted contract extraction workflow.
+- **GovTech Singapore** · **100+ governance controls**<br>Built Airflow pipelines and led an AI policy simulation prototype, one of six projects selected for **GovTech LAUNCH!** The team is developing it further through **GovTech’s AI Incubator with Google**.
+- **SkillsFuture Singapore** · **10K+ API requests per day** · **Latency under 200 ms** · **5+ TB per month**<br>Built the APIs and orchestrated the data pipelines.
+- **Razer** · **70B+ events**<br>Built ETL pipelines that ingested and backfilled events for commerce analytics.
 
 ## Awards & competitions
+
+### Wins
 
 - 🥇 **1st place** · Bending Spoons First Commit 2026. Built a product from scratch in three days with my team.
 - 🥇 **1st place** · UBS SMU-X IT Solution Architecture Award 2026 for our multi-agent client onboarding prototype.
 - 🥇 **Winner** · Access to Justice Community Co-Lab 2026 (one of five winning teams). ClearAir was showcased at LAW@CDC and featured in [The Straits Times](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit).
 - 🏆 **Winner (top 3, individual category)** · GovTech DG Sprints Vibe Coding Challenge 2026
 - 🏆 **Track Winner and Overall Top 9** · Manus AI for All Create-a-thon 2026, Singapore
+
+### Placements
+
 - 🥉 **3rd place** · Shopee SMART Hackathon 2026. Built an AI tool that tracked sentiment and trends in Glassdoor reviews.
 - 🥉 **3rd place** · SCS × AWS Jam Hackathon 2025
 - 🏆 **5th place** · AI+X Soul Mate Pioneers, representing SMU and Singapore in Seoul. [Event coverage](https://www.etnews.com/20260131000010)
