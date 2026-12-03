@@ -30,10 +30,6 @@ I build **backend systems, data infrastructure, and AI tools**.
 - 🥇 **1st place** · UBS SMU-X IT Solution Architecture Award 2026 for our multi-agent client onboarding prototype.
 - 🏆 **One of five winning teams** · Access to Justice Community Co-Lab 2026. ClearAir was showcased at LAW@CDC.
 - 🥉 **3rd place** · Shopee SMART Hackathon 2026. Built an AI tool that tracked sentiment and trends in Glassdoor reviews.
-
-<details>
-<summary>More hackathon and competition results</summary>
-
 - **Top 3, individual category** · GovTech DG Sprints Vibe Coding Challenge 2026
 - **Finalist, top 9** · Manus AI for All Create-a-thon 2026, Singapore
 - **One of five international finalist teams** · AI+X Soul Mate Pioneers, representing SMU and Singapore in Seoul. [Event coverage](https://www.etnews.com/20260131000010)
@@ -41,8 +37,6 @@ I build **backend systems, data infrastructure, and AI tools**.
 - **17th worldwide** · Indonesia Young Coders League 2025
 - **Top 30** · Ellipsis Tech Series Hackathon 2024 (HTX)
 - **Top 20%, open category** · GovTech AI Capture-the-Flag 2024
-
-</details>
 
 ## Community
 
