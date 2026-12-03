@@ -2,7 +2,7 @@
 
 ![A terminal, database, and AI network connected by a data pipeline](assets/profile-banner.svg)
 
-I build **backend systems, data pipelines, and applied AI tools**. I’m a penultimate-year Computer Science student and Global Impact Scholar at Singapore Management University.
+I build **backend systems, data pipelines, and applied AI tools**. I study Computer Science and Business Management at Singapore Management University as a Global Impact Scholar.
 
 **Incoming Backend Engineer Intern at TikTok Shop (Europe)** · **QwenWork Global Ambassador**
 
@@ -26,15 +26,30 @@ I build **backend systems, data pipelines, and applied AI tools**. I’m a penul
 
 ![Python, SQL, Airflow, and AWS](assets/toolkit.svg)
 
+## Education & credentials
+
+**Singapore Management University** · Aug 2024 – Aug 2028 (expected)
+
+Double degree in **Computer Science (BSc)** and **Business Management (BBM)**.
+
+Dean’s List (AY 2024/25 and 2025/26) · SMUSA Student Life Award (AY 2024/25) · IMDA SG Digital Young Leaders Programme
+
+### Selected credentials
+
+- **AWS** — [Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) (Aug 2026) · [Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/) (Jul 2026)
+- **Google** — [Advanced Data Analytics Certificate](https://www.grow.google/certificates/advanced-data-analytics/) · [Cybersecurity Certificate](https://grow.google/certificates/cybersecurity/) (2025)
+- **HarvardX** — [CS50x verified certificate](https://courses.edx.org/certificates/e4490d31225746aabb5cfae802ac2816) (2023)
+
 ## Community & leadership
 
-- **SMU Artificial Intelligence Club** — I lead research and previously led partnerships. I helped organise the GMI × Z.ai Agent Forge Hackathon, where **100+ builders shipped 16 projects**. [Event recap](https://www.linkedin.com/posts/waveai-global_ai-hackathon-singapore-activity-7449781807593570304-0LLq)
+- **SMU Artificial Intelligence Club** — I lead research and previously led partnerships and served as vice president. I helped organise the GMI × Z.ai Agent Forge Hackathon, where **100+ builders shipped 16 projects**. [Event recap](https://www.linkedin.com/posts/waveai-global_ai-hackathon-singapore-activity-7449781807593570304-0LLq)
 - **Savvy Savers** — I co-founded and lead a youth financial literacy initiative that teaches budgeting through simulation camps. We received funding in Season 5 of the Youth Action Challenge. [TheSmartLocal feature](https://thesmartlocal.com/read/youth-action-challenge-2024/) · [National Youth Council project profile](https://isomer-user-content.by.gov.sg/139/25ad93c1-9d02-4d66-8bcb-4100a310aced/YAC%20S5%20Project%20Summary%20for%20Website.pdf#page=11)
 - **Interact Club of Sembawang** — As charter president, I helped start Singapore’s first public health-focused Interact Club and led youth outreach projects with Yishun Health and HealthServe. [The Straits Times](https://www.straitstimes.com/singapore/new-interact-club-in-sembawang-has-community-health-as-its-youth-members-main-objective) · [CNA](https://www.youtube.com/watch?v=XWEcvVXSJI8) · [联合早报](https://www.zaobao.com.sg/news/singapore/story20220616-1283388)
 
 <details>
 <summary>More community work and coverage</summary>
 
+- **Teaching and mentoring** — Taught a C programming workshop with Ellipsis and mentored students through SMU’s First to Fly programme.
 - **SMU Whitehat Society** — Led partnerships and raised over **$43,000 in sponsorships** for [WhiteHacks 2025](https://www.linkedin.com/posts/smuwhitehats_limitless-techisthefuture-explorethepossibilities-activity-7309164786628337666-MMSa), a cybersecurity outreach programme for junior college and polytechnic students.
 - **Talent Exchange** — Represented SMU at the 12th Lee Kuan Yew Global Business Plan Competition and pitched to deep-tech founders. [Watch my segment](https://www.youtube.com/watch?v=86mYv3IuuNY&t=131s)
 - **Merlion Exchange Programme** — Represented SMU in an ASEAN sustainability exchange and was featured in the inaugural programme newsletter.
@@ -47,6 +62,7 @@ I build **backend systems, data pipelines, and applied AI tools**. I’m a penul
 
 - 🥇 **Bending Spoons First Commit 2026** — 1st place with a three-person team that built a product in three days
 - 🥇 **UBS SMU-X IT Solution Architecture Award 2026** — 1st place for a team-built multi-agent client onboarding prototype
+- **2025 competitions** — 3rd place with my team at the SCS × AWS Jam Hackathon and 17th globally in the Indonesia Young Coders League. [SMU IIE Year in Review](https://iie.smu.edu.sg/sites/iie.smu.edu.sg/files/2025_Year%20in%20Review/2025%20Year%20in%20Review_compressed.pdf#page=11)
 - [**Ryde Education Merit Awards 2024**](https://rydesharing.com/congratulations-to-the-award-recipients-of-rema-2024/) — Appreciation Award for work in AI, cybersecurity, and financial literacy outreach
 
 ## GitHub activity
