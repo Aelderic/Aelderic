@@ -12,7 +12,7 @@ I build **backend systems, data infrastructure, and AI tools**.
 
 ## Featured projects
 
-- [**Builder Starter Kit**](https://github.com/Aelderic/builder-starter-kit) — The hands-on companion to my *From Users to Builders* talk, with a workflow for taking an idea to a working prototype with an AI coding agent.
+- [**Builder Starter Kit**](https://github.com/Aelderic/builder-starter-kit) — I created this hands-on kit for *From Users to Builders*, a talk I gave as an invited panellist at the [Pan-Canadian AI Webinar](https://mcmaster.wat2do.io/events/58782) hosted by the Young Generation chapters of the Association of Korean-Canadian Scientists and Engineers (AKCSE). The kit guides you from an idea to a working prototype with an AI coding agent.
 - [**Wise Card Case Study**](https://github.com/Aelderic/wise-card-case-study) — Python notebooks and SQL for analysing card profitability, forecasting customer value, and comparing growth opportunities across markets.
 - [**ClearAir**](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit) — I co-built a prototype that helps young people trying to quit vaping track progress and get support between counselling sessions.
 
