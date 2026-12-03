@@ -50,3 +50,18 @@ I build **backend systems, data infrastructure, and AI tools**.
 ![Python, SQL, Airflow, and AWS](assets/toolkit.svg)
 
 AWS Certified AI Practitioner · AWS Certified Cloud Practitioner
+
+<details>
+<summary>Google and Heicoders Academy credentials</summary>
+
+**Google**
+
+- **Jan 2025** — Advanced Data Analytics, Data Analytics, Cybersecurity, Project Management, UX Design, and Digital Marketing & E-commerce
+- **Dec 2024** — AI Essentials and Prompting Essentials
+
+**Heicoders Academy**
+
+- **Dec 2024** — Data Analytics Nanodegree, AI200 Applied Machine Learning, and DM100 Performance-Driven Digital Marketing with AI
+- **May 2024** — AI100 Python Programming & Data Visualisation and DA100 Data Analytics with SQL and Tableau
+
+</details>
