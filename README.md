@@ -12,9 +12,9 @@
 
 ## Featured projects
 
-### 🔁 [HandOff](https://github.com/Aelderic/HandOff)
+### 🔁 [HandOff](https://github.com/Aelderic/handoff)
 
-I built HandOff to help teams carry project decisions across AI coding agents. It turns Git-tracked decisions into task-specific briefs, flags relevant rules the original brief missed when work expands, and lets teammates verify changes with local checks.
+I built HandOff to carry team decisions across coding agents. Native hooks deliver file-specific, Git-reviewed rules to Claude Code, Codex CLI, Gemini CLI, and GitHub Copilot CLI. HandOff also prepares task briefs and runs local verification checks. [Try the demo](https://github.com/Aelderic/handoff#try-the-demo)
 
 ### 🏘️ [Neighbourly](https://github.com/sofiabesenski4/neighbourly)
 
@@ -22,15 +22,19 @@ I chose the University of Victoria for my exchange to work on AI for social good
 
 ### 🧰 [Builder Starter Kit](https://github.com/Aelderic/builder-starter-kit)
 
-I created this hands-on kit for *From Users to Builders*, a talk I gave as an invited panellist at the [Pan-Canadian AI Webinar](https://mcmaster.wat2do.io/events/58782) hosted by the Young Generation chapters of the Association of Korean-Canadian Scientists and Engineers (AKCSE). The kit guides you from an idea to a working prototype with an AI coding agent.
+I created this student resource directory for *From Users to Builders*, a talk I gave as an invited panellist at the [Pan-Canadian AI Webinar](https://mcmaster.wat2do.io/events/58782) hosted by the Young Generation chapters of the Association of Korean-Canadian Scientists and Engineers (AKCSE). It brings together agent skills, SDK guides, and hands-on examples for building and evaluating AI features. [10-minute walkthrough](https://github.com/Aelderic/builder-starter-kit/blob/main/START-HERE.md)
 
 ### 🌱 [ClearAir](https://www.straitstimes.com/singapore/community/seeing-p2-boy-with-hsa-fine-for-vaping-spurred-smu-law-student-to-create-app-for-youth-to-quit-habit)
 
-I led end-to-end development of this app for young people trying to quit vaping, with progress tracking and support between counselling sessions. We rolled it out for testing and are discussing wider pilots with Singapore’s Ministry of Law, the People’s Association, and other partners while pursuing additional funding.
+I led end-to-end development of this React and Express app for young people trying to quit vaping, with progress tracking and support between counselling sessions. We rolled it out for testing and are discussing wider pilots with Singapore’s Ministry of Law, the People’s Association, and other partners while pursuing additional funding. [Source code](https://github.com/Xerozzz/LawABC)
 
 ### 📊 [Wise Card Case Study](https://github.com/Aelderic/wise-card-case-study)
 
-Python notebooks and SQL for analysing card profitability, forecasting customer value, and comparing growth opportunities across markets.
+Python notebooks and SQL for analysing card profitability, forecasting 12-month customer value, and comparing growth opportunities across markets.
+
+### 🔬 [Phishing detection research](https://github.com/UVic-Data-Mining/Research-Note/blob/main/anson-phishing-detection/milestone2-comparative-analysis/README.md)
+
+For a UVic data mining project, I compared how phishing URL detectors are evaluated and proposed a way to analyse where they miss suspicious URLs.
 
 ## Engineering impact
 
