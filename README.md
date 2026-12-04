@@ -12,6 +12,10 @@
 
 ## Featured projects
 
+### 🔁 [HandOff](https://github.com/Aelderic/HandOff)
+
+I built HandOff to help teams carry project decisions across AI coding agents. It turns Git-tracked decisions into task-specific briefs, flags relevant rules the original brief missed when work expands, and lets teammates verify changes with local checks.
+
 ### 🏘️ [Neighbourly](https://github.com/sofiabesenski4/neighbourly)
 
 I chose the University of Victoria for my exchange to work on AI for social good. Through **INSPIRE’s STEM for Social Impact programme**, my team partnered with **The Existence Project** to build a RAG chatbot and printable resource guides that help people experiencing homelessness in Victoria find food, shelter, and other local services. [INSPIRE project profile](https://inspireuvic.org/project/neighbourly/)
